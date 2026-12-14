@@ -52,7 +52,7 @@ struct TimerCard: View {
                 }
                 .animation(.easeInOut, value: bubbleText)
 
-            BatongView(mood: mood, size: 240)
+            BatongView(mood: mood, size: 260)
                 .id(mood)
                 .transition(.opacity)
 

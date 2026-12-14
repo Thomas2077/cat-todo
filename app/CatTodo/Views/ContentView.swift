@@ -47,9 +47,7 @@ struct ContentView: View {
 private struct HeaderView: View {
     var body: some View {
         HStack(spacing: 12) {
-            BatongView(mood: .idle, size: 48)
-                .frame(width: 48, height: 44)
-                .clipped()
+            BatongView(mood: .idle, size: 52, showsScene: false)
             VStack(alignment: .leading, spacing: 2) {
                 Text("八筒专注")
                     .font(.system(size: 26, weight: .bold, design: .rounded))
