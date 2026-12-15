@@ -1,0 +1,221 @@
+/* 简体中文 */
+"app.name" = "八筒 To Do";
+"lang.system" = "跟随系统";
+"lang.title" = "应用语言";
+
+/* Tabs */
+"tab.today" = "今天";
+"tab.focus" = "专注";
+"tab.lists" = "清单";
+"tab.batong" = "八筒";
+
+/* Common */
+"common.done" = "完成";
+"common.cancel" = "取消";
+"common.save" = "保存";
+"common.close" = "关闭";
+"common.add" = "添加";
+"common.delete" = "删除";
+"common.uncategorized" = "未分类";
+"common.untitled" = "未命名任务";
+"date.today" = "今天";
+"date.yesterday" = "昨天";
+"date.tomorrow" = "明天";
+"duration.mins" = "%d 分钟";
+"duration.hours" = "%d 小时";
+"duration.hours_mins" = "%d 小时 %d 分钟";
+
+/* My Day */
+"myday.title" = "我的一天";
+"myday.quick_add" = "添加任务，八筒帮你记着";
+"myday.menu.hide_done" = "隐藏已完成任务";
+"myday.menu.show_done" = "显示已完成任务";
+"myday.menu.sort" = "排序方式（%@）";
+"myday.menu.import" = "从其他清单挑入今天";
+"myday.sort.manual" = "默认排序";
+"myday.sort.important" = "重要优先";
+"myday.sort.estimated" = "预估番茄最多";
+"myday.empty.zero_title" = "今天还没有安排任务";
+"myday.empty.zero_desc" = "在上方写下第一件事，八筒陪你一起完成";
+"myday.empty.done_title" = "所有待办都完成啦！";
+"myday.empty.done_desc" = "八筒奖励你休息一下，去喝口水吧";
+"myday.import.title" = "挑入「我的一天」";
+"myday.import.empty_title" = "没有可导入的待办";
+"myday.import.empty_desc" = "所有未完成的任务都已经在「我的一天」里啦";
+"myday.import.btn" = "加入今天";
+"myday.import.meta" = "%@ · 预估 %d 个番茄";
+
+/* Task Row & Detail */
+"task.context.focus" = "开始番茄专注";
+"task.context.unstar" = "取消重要标记";
+"task.context.star" = "标记为重要";
+"task.context.remove_myday" = "从「我的一天」移出";
+"task.context.add_myday" = "添加到「我的一天」";
+"task.context.delete" = "删除任务";
+"task.detail.title" = "任务详情";
+"task.detail.name_placeholder" = "任务名称";
+"task.detail.notes_placeholder" = "添加备注（八筒会帮你记好细节）...";
+"task.detail.pomo_goal" = "番茄钟目标";
+"task.detail.pomo_progress" = "已完成 %d / 预估 %d";
+"task.detail.pomo_estimate" = "预估需要 %d 个番茄（约 %d 分钟）";
+"task.detail.start_now" = "立刻去专注这个任务";
+"task.detail.list" = "所属清单";
+"task.detail.myday" = "添加到「我的一天」";
+"task.detail.important" = "标记为「重要」";
+"task.detail.due_toggle" = "设置计划日期";
+"task.detail.due_date" = "计划日期";
+"task.detail.delete_confirm" = "确定要删除这个任务吗？";
+
+/* Pomodoro Focus */
+"focus.title" = "专注";
+"focus.phase.focus" = "专注";
+"focus.phase.short" = "短休";
+"focus.phase.long" = "长休";
+"focus.current_task" = "当前任务";
+"focus.free_focus_pick" = "自由专注（点击选择任务）";
+"focus.free_focus" = "自由专注";
+"focus.summary" = "今日 %d 个番茄 · %d 分钟";
+"focus.banner.supervising" = "八筒监工中";
+"focus.banner.working" = "八筒认真监工中 · %@";
+"focus.banner.resting" = "八筒陪你休息中 · %@";
+"focus.sub.ready" = "准备好了就开始，八筒会一直看着";
+"focus.sub.running" = "嘘，专心做事，八筒正在桌边盯着你呢";
+"focus.sub.paused" = "暂停一下也没关系，八筒摇着尾巴等你回来";
+"focus.sub.short_running" = "八筒正在伸懒腰，你也起来活动一下吧";
+"focus.sub.short_ready" = "短休片刻，喝口水摸摸八筒";
+"focus.sub.long_running" = "连续专注太棒啦！八筒蜷成一团陪你长休";
+"focus.sub.long_ready" = "享受长休息，给大脑充个电";
+"focus.confirm.reset_msg" = "八筒正看着呢，确定要重置当前计时吗？";
+"focus.confirm.reset_btn" = "确定重置";
+"focus.confirm.skip_msg" = "确定要跳过当前阶段直接进入下一阶段吗？";
+"focus.confirm.skip_btn" = "确定跳过";
+"focus.confirm.switch_msg" = "当前计时还未结束，确定切换到「%@」吗？";
+"focus.confirm.switch_btn" = "确定切换";
+"focus.confirm.keep" = "继续当前计时";
+"focus.picker.title" = "选择专注任务";
+"focus.picker.free" = "自由专注（不绑定具体任务）";
+"focus.picker.section" = "选择要专注的待办";
+"focus.toast.done" = "完成 1 个番茄（%d 分钟），八筒为你骄傲！";
+"focus.toast.break_done" = "休息结束啦，八筒蹲回书桌等你继续～";
+"focus.notif.focus_title" = "🍅 专注完成！";
+"focus.notif.focus_body" = "已经专注满 %d 分钟啦，八筒批准你起来伸个懒腰、喝口水～";
+"focus.notif.break_title" = "🐾 休息结束啦";
+"focus.notif.break_body" = "八筒已经蹲回红格子毯上，等你开始下一轮专注！";
+
+/* Settings */
+"settings.title" = "专注设置";
+"settings.sec.duration" = "时长设置（分钟）";
+"settings.focus_min" = "专注时长：%d 分钟";
+"settings.short_min" = "短休时长：%d 分钟";
+"settings.long_min" = "长休时长：%d 分钟";
+"settings.sec.goal" = "每日目标与节奏";
+"settings.daily_goal" = "每日番茄目标：%d 个";
+"settings.long_interval" = "长休间隔：每 %d 个番茄";
+"settings.auto_break" = "专注结束后自动开始休息";
+"settings.auto_focus" = "休息结束后自动开始专注";
+"settings.sec.feedback" = "提醒与反馈";
+"settings.sound" = "完成提示音与通知铃声";
+"settings.haptics" = "触感震动反馈";
+"settings.restore_default" = "恢复标准番茄时长（25 / 5 / 15）";
+
+/* Lists */
+"lists.header_title" = "八筒的待办";
+"lists.header_sub" = "今天还有 %d 件事 · 已专注 %d 分钟";
+"lists.search" = "搜索任务";
+"lists.search_results" = "搜索结果（%d）";
+"lists.search_empty" = "没有找到匹配「%@」的任务";
+"lists.smart.myday" = "我的一天";
+"lists.smart.important" = "重要";
+"lists.smart.planned" = "计划内";
+"lists.smart.history" = "番茄记录";
+"lists.smart.all" = "全部任务";
+"lists.my_lists" = "我的清单";
+"lists.new_list" = "新建清单";
+"lists.edit_list" = "编辑清单";
+"lists.edit_list_ctx" = "编辑清单名称与颜色";
+"lists.delete_list" = "删除清单";
+"lists.add_to_smart" = "快速添加到「%@」...";
+"lists.add_to_custom" = "在「%@」中添加任务...";
+"lists.empty_title" = "暂无任务";
+"lists.empty_desc" = "在上方添加一条任务吧";
+"lists.custom_empty_title" = "清单还是空的";
+"lists.custom_empty_desc" = "添加第一条属于「%@」的待办吧";
+"lists.form.name" = "清单名称";
+"lists.form.placeholder" = "例如：阅读、健身、旅行...";
+"lists.form.color" = "圆点颜色";
+
+/* History */
+"history.title" = "番茄记录";
+"history.add_manual" = "补录";
+"history.manual_badge" = "补录";
+"history.day_summary" = "%d 个番茄 · %d 分钟";
+"history.empty_title" = "还没有番茄记录";
+"history.empty_desc" = "完成一个专注番茄或点击右上角手动补录吧";
+"history.manual.title" = "手动补录番茄";
+"history.manual.task_sec" = "关联任务";
+"history.manual.task" = "任务";
+"history.manual.time_sec" = "专注时间";
+"history.manual.duration" = "专注时长：%d 分钟";
+"history.manual.end_time" = "结束时间";
+
+/* Batong Profile */
+"batong.title" = "八筒陪伴中心";
+"batong.name" = "八筒";
+"batong.pet" = "摸摸 🐾";
+"batong.mood.working" = "认真监工中";
+"batong.mood.resting" = "伸懒腰休息中";
+"batong.mood.waiting" = "等你开工中";
+"batong.mood.purring" = "开心打呼噜";
+"batong.quote.0" = "今天已经专注得很棒啦，再完成 1 个番茄就奖励摸摸下巴～";
+"batong.quote.1" = "喵～把手机放下，八筒在红格子毯上陪你一起啃完这份待办！";
+"batong.quote.2" = "咕噜咕噜…专注的时候时间过得特别快，别忘了按时短休哦。";
+"batong.quote.3" = "只要迈出前 5 分钟，八筒保证你后面会越做越顺手！";
+"batong.quote.4" = "辛苦啦！今天的每颗小番茄，八筒都帮你一颗颗数着呢。";
+"batong.metric.today" = "今日专注";
+"batong.metric.today_unit" = "分钟";
+"batong.metric.total" = "累计番茄";
+"batong.metric.total_unit" = "个";
+"batong.metric.done" = "待办完成";
+"batong.metric.done_unit" = "全部";
+"batong.week_card.title" = "近 7 日时间消耗（按分类叠加）";
+"batong.week_card.total" = "共 %@";
+"batong.week_card.more" = "详细报表";
+"batong.dist.title" = "各清单专注分布";
+"batong.setting.timer" = "专注时长与每日目标";
+"batong.setting.timer_val" = "%d/%d/%d 分钟";
+"batong.setting.history" = "历史番茄记录时间轴";
+"batong.setting.history_val" = "%d 条";
+"batong.setting.notif" = "后台到点推送通知";
+"batong.setting.notif_on" = "已开启";
+"batong.setting.notif_off" = "未授权";
+"batong.setting.notif_ask" = "点击开启";
+"batong.setting.notif_check" = "点击检查";
+"batong.setting.reset" = "恢复设计稿演示数据";
+"batong.setting.reset_msg" = "将清空当前所有任务和记录，并恢复为设计稿初始演示数据？";
+"batong.setting.reset_btn" = "确认恢复演示数据";
+
+/* Time Analytics */
+"analytics.title" = "时间消耗看板";
+"analytics.range.day" = "日";
+"analytics.range.week" = "周";
+"analytics.range.month" = "月";
+"analytics.range.all" = "全部";
+"analytics.sub.day" = "今日投入总时长";
+"analytics.sub.week" = "近 7 天投入总时长";
+"analytics.sub.month" = "近 30 天投入总时长";
+"analytics.sub.all" = "累计投入总时长";
+"analytics.mode.category" = "按分类";
+"analytics.mode.task" = "按事项";
+"analytics.filtered" = "已筛选：%@";
+"analytics.avg_summary" = "共 %d 个番茄 · 日均 %@";
+"analytics.detail_title" = "时间消耗明细";
+"analytics.pomo_count" = "(%d 番茄)";
+"analytics.task_meta" = "%@ · %d 个番茄 · 占 %d%%";
+"analytics.empty" = "该时间范围内还没有专注记录，开启一个番茄钟试试吧～";
+"analytics.slot.night" = "凌晨";
+"analytics.slot.morning" = "上午";
+"analytics.slot.afternoon" = "下午";
+"analytics.slot.evening" = "晚上";
+"analytics.label.today" = "今日";
+"analytics.label.last6d" = "近6天";
+"analytics.label.month" = "%d月";

@@ -1,0 +1,221 @@
+/* 日本語 */
+"app.name" = "八筒 To Do";
+"lang.system" = "システムに従う";
+"lang.title" = "アプリ言語";
+
+/* Tabs */
+"tab.today" = "今日";
+"tab.focus" = "集中";
+"tab.lists" = "リスト";
+"tab.batong" = "八筒";
+
+/* Common */
+"common.done" = "完了";
+"common.cancel" = "キャンセル";
+"common.save" = "保存";
+"common.close" = "閉じる";
+"common.add" = "追加";
+"common.delete" = "削除";
+"common.uncategorized" = "未分類";
+"common.untitled" = "名称未設定タスク";
+"date.today" = "今日";
+"date.yesterday" = "昨日";
+"date.tomorrow" = "明日";
+"duration.mins" = "%d 分";
+"duration.hours" = "%d 時間";
+"duration.hours_mins" = "%d 時間 %d 分";
+
+/* My Day */
+"myday.title" = "今日の予定";
+"myday.quick_add" = "タスクを追加、八筒が覚えておくよ";
+"myday.menu.hide_done" = "完了済みを隠す";
+"myday.menu.show_done" = "完了済みを表示";
+"myday.menu.sort" = "並び替え（%@）";
+"myday.menu.import" = "他のリストから今日へ追加";
+"myday.sort.manual" = "標準";
+"myday.sort.important" = "重要優先";
+"myday.sort.estimated" = "予想ポモドーロ順";
+"myday.empty.zero_title" = "今日のタスクはまだありません";
+"myday.empty.zero_desc" = "上から最初のタスクを追加しよう。八筒が一緒に見守るよ";
+"myday.empty.done_title" = "今日のタスクはすべて完了！";
+"myday.empty.done_desc" = "八筒もご満悦。少し休憩してお水を飲もう";
+"myday.import.title" = "「今日の予定」に追加";
+"myday.import.empty_title" = "追加できるタスクがありません";
+"myday.import.empty_desc" = "未完了のタスクはすべて今日に入っています";
+"myday.import.btn" = "今日へ";
+"myday.import.meta" = "%@ · 予想 %d ポモドーロ";
+
+/* Task Row & Detail */
+"task.context.focus" = "ポモドーロ集中を開始";
+"task.context.unstar" = "重要を解除";
+"task.context.star" = "重要としてマーク";
+"task.context.remove_myday" = "「今日の予定」から外す";
+"task.context.add_myday" = "「今日の予定」に追加";
+"task.context.delete" = "タスクを削除";
+"task.detail.title" = "タスク詳細";
+"task.detail.name_placeholder" = "タスク名";
+"task.detail.notes_placeholder" = "メモを追加（八筒がしっかり覚えておくよ）...";
+"task.detail.pomo_goal" = "ポモドーロ目標";
+"task.detail.pomo_progress" = "完了 %d / 予想 %d";
+"task.detail.pomo_estimate" = "予想 %d ポモドーロ（約 %d 分）";
+"task.detail.start_now" = "今すぐこのタスクに集中";
+"task.detail.list" = "リスト";
+"task.detail.myday" = "「今日の予定」に追加";
+"task.detail.important" = "「重要」に設定";
+"task.detail.due_toggle" = "予定日を設定";
+"task.detail.due_date" = "予定日";
+"task.detail.delete_confirm" = "このタスクを削除しますか？";
+
+/* Pomodoro Focus */
+"focus.title" = "集中";
+"focus.phase.focus" = "集中";
+"focus.phase.short" = "小休憩";
+"focus.phase.long" = "長休憩";
+"focus.current_task" = "現在のタスク";
+"focus.free_focus_pick" = "フリー集中（タップして選択）";
+"focus.free_focus" = "フリー集中";
+"focus.summary" = "今日 %d ポモドーロ · %d 分";
+"focus.banner.supervising" = "八筒が見守り中";
+"focus.banner.working" = "八筒が集中見守り中 · %@";
+"focus.banner.resting" = "八筒と休憩中 · %@";
+"focus.sub.ready" = "準備ができたらスタート。八筒がずっと見てるよ";
+"focus.sub.running" = "しーっ、集中タイム。八筒が机の上で見守ってるよ";
+"focus.sub.paused" = "ひと休みしても大丈夫。八筒がしっぽを振って待ってるよ";
+"focus.sub.short_running" = "八筒も伸びをしてるよ。少し体を動かそう";
+"focus.sub.short_ready" = "短い休憩タイム。水を飲んで八筒をなでよう";
+"focus.sub.long_running" = "すごい集中力！八筒も丸くなって長休憩";
+"focus.sub.long_ready" = "ゆっくり休んでリフレッシュしよう";
+"focus.confirm.reset_msg" = "八筒が見てるよ！現在のタイマーをリセットしますか？";
+"focus.confirm.reset_btn" = "リセットする";
+"focus.confirm.skip_msg" = "現在のフェーズをスキップして次へ進みますか？";
+"focus.confirm.skip_btn" = "スキップする";
+"focus.confirm.switch_msg" = "タイマー計測中です。「%@」に切り替えますか？";
+"focus.confirm.switch_btn" = "切り替える";
+"focus.confirm.keep" = "このまま続ける";
+"focus.picker.title" = "集中タスクを選択";
+"focus.picker.free" = "フリー集中（タスク未設定）";
+"focus.picker.section" = "タスクを選ぶ";
+"focus.toast.done" = "1 ポモドーロ完了（%d 分）！八筒も誇らしいよ！";
+"focus.toast.break_done" = "休憩終了！八筒が机で待ってるよ～";
+"focus.notif.focus_title" = "🍅 集中完了！";
+"focus.notif.focus_body" = "%d 分間よく頑張ったね！八筒から休憩許可が出たよ～";
+"focus.notif.break_title" = "🐾 休憩終了";
+"focus.notif.break_body" = "八筒が赤いチェック毛布の上で次の集中を待ってるよ！";
+
+/* Settings */
+"settings.title" = "タイマー設定";
+"settings.sec.duration" = "時間設定（分）";
+"settings.focus_min" = "集中時間：%d 分";
+"settings.short_min" = "小休憩：%d 分";
+"settings.long_min" = "長休憩：%d 分";
+"settings.sec.goal" = "目標とサイクル";
+"settings.daily_goal" = "1日の目標：%d ポモドーロ";
+"settings.long_interval" = "長休憩の間隔：%d 回ごと";
+"settings.auto_break" = "集中後に自動で休憩開始";
+"settings.auto_focus" = "休憩後に自動で集中開始";
+"settings.sec.feedback" = "通知とフィードバック";
+"settings.sound" = "完了サウンドと通知音";
+"settings.haptics" = "触覚フィードバック";
+"settings.restore_default" = "標準設定に戻す（25 / 5 / 15）";
+
+/* Lists */
+"lists.header_title" = "八筒のタスク";
+"lists.header_sub" = "今日の残り %d 件 · 集中 %d 分";
+"lists.search" = "タスクを検索";
+"lists.search_results" = "検索結果（%d）";
+"lists.search_empty" = "「%@」に一致するタスクがありません";
+"lists.smart.myday" = "今日の予定";
+"lists.smart.important" = "重要";
+"lists.smart.planned" = "予定あり";
+"lists.smart.history" = "集中記録";
+"lists.smart.all" = "すべてのタスク";
+"lists.my_lists" = "マイリスト";
+"lists.new_list" = "新しいリスト";
+"lists.edit_list" = "リストを編集";
+"lists.edit_list_ctx" = "名前と色を編集";
+"lists.delete_list" = "リストを削除";
+"lists.add_to_smart" = "「%@」にすばやく追加...";
+"lists.add_to_custom" = "「%@」にタスクを追加...";
+"lists.empty_title" = "タスクなし";
+"lists.empty_desc" = "上から新しいタスクを追加しよう";
+"lists.custom_empty_title" = "リストは空です";
+"lists.custom_empty_desc" = "「%@」に最初のタスクを追加しよう";
+"lists.form.name" = "リスト名";
+"lists.form.placeholder" = "例：読書、運動、旅行...";
+"lists.form.color" = "カラー";
+
+/* History */
+"history.title" = "集中記録";
+"history.add_manual" = "記録";
+"history.manual_badge" = "手動";
+"history.day_summary" = "%d ポモドーロ · %d 分";
+"history.empty_title" = "集中記録はまだありません";
+"history.empty_desc" = "ポモドーロを完了するか右上の＋から手動記録できます";
+"history.manual.title" = "手動で集中を記録";
+"history.manual.task_sec" = "関連タスク";
+"history.manual.task" = "タスク";
+"history.manual.time_sec" = "時間";
+"history.manual.duration" = "集中時間：%d 分";
+"history.manual.end_time" = "終了時刻";
+
+/* Batong Profile */
+"batong.title" = "八筒センター";
+"batong.name" = "八筒";
+"batong.pet" = "なでる 🐾";
+"batong.mood.working" = "見守り中";
+"batong.mood.resting" = "のび〜中";
+"batong.mood.waiting" = "待機中";
+"batong.mood.purring" = "ゴロゴロ";
+"batong.quote.0" = "今日もよく集中できてるね！あと1ポモドーロであごなで解禁～";
+"batong.quote.1" = "にゃー、スマホを置いて赤いチェックの毛布で一緒に頑張ろう！";
+"batong.quote.2" = "ゴロゴロ…集中してるとあっという間だね。小休憩も忘れずに。";
+"batong.quote.3" = "最初の5分だけ始めれば、あとはすいすい進むよ！";
+"batong.quote.4" = "お疲れさま！今日のトマト、八筒が全部数えてたよ。";
+"batong.metric.today" = "今日の集中";
+"batong.metric.today_unit" = "分";
+"batong.metric.total" = "累計";
+"batong.metric.total_unit" = "回";
+"batong.metric.done" = "完了率";
+"batong.metric.done_unit" = "全体";
+"batong.week_card.title" = "直近7日間の時間消費（カテゴリ別）";
+"batong.week_card.total" = "合計 %@";
+"batong.week_card.more" = "詳細";
+"batong.dist.title" = "カテゴリ別の時間配分";
+"batong.setting.timer" = "集中時間と1日の目標";
+"batong.setting.timer_val" = "%d/%d/%d 分";
+"batong.setting.history" = "集中記録タイムライン";
+"batong.setting.history_val" = "%d 件";
+"batong.setting.notif" = "バックグラウンド通知";
+"batong.setting.notif_on" = "オン";
+"batong.setting.notif_off" = "未許可";
+"batong.setting.notif_ask" = "許可する";
+"batong.setting.notif_check" = "確認";
+"batong.setting.reset" = "デモデータを復元";
+"batong.setting.reset_msg" = "現在のデータをクリアして初期デモデータに戻しますか？";
+"batong.setting.reset_btn" = "デモデータを復元";
+
+/* Time Analytics */
+"analytics.title" = "時間消費レポート";
+"analytics.range.day" = "日";
+"analytics.range.week" = "週";
+"analytics.range.month" = "月";
+"analytics.range.all" = "全期間";
+"analytics.sub.day" = "今日の合計時間";
+"analytics.sub.week" = "直近7日間の合計時間";
+"analytics.sub.month" = "直近30日間の合計時間";
+"analytics.sub.all" = "累計の合計時間";
+"analytics.mode.category" = "カテゴリ別";
+"analytics.mode.task" = "タスク別";
+"analytics.filtered" = "絞り込み：%@";
+"analytics.avg_summary" = "計 %d 回 · 1日平均 %@";
+"analytics.detail_title" = "時間消費の内訳";
+"analytics.pomo_count" = "(%d 回)";
+"analytics.task_meta" = "%@ · %d 回 · %d%%";
+"analytics.empty" = "この期間の集中記録はまだありません。タイマーを始めてみよう！";
+"analytics.slot.night" = "深夜";
+"analytics.slot.morning" = "午前";
+"analytics.slot.afternoon" = "午後";
+"analytics.slot.evening" = "夜";
+"analytics.label.today" = "今日";
+"analytics.label.last6d" = "直近6日";
+"analytics.label.month" = "%d月";

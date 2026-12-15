@@ -1,0 +1,221 @@
+/* English */
+"app.name" = "Batong To Do";
+"lang.system" = "Follow System";
+"lang.title" = "Language";
+
+/* Tabs */
+"tab.today" = "Today";
+"tab.focus" = "Focus";
+"tab.lists" = "Lists";
+"tab.batong" = "Batong";
+
+/* Common */
+"common.done" = "Done";
+"common.cancel" = "Cancel";
+"common.save" = "Save";
+"common.close" = "Close";
+"common.add" = "Add";
+"common.delete" = "Delete";
+"common.uncategorized" = "General";
+"common.untitled" = "Untitled Task";
+"date.today" = "Today";
+"date.yesterday" = "Yesterday";
+"date.tomorrow" = "Tomorrow";
+"duration.mins" = "%d min";
+"duration.hours" = "%d hr";
+"duration.hours_mins" = "%d hr %d min";
+
+/* My Day */
+"myday.title" = "My Day";
+"myday.quick_add" = "Add a task, Batong will remember";
+"myday.menu.hide_done" = "Hide Completed";
+"myday.menu.show_done" = "Show Completed";
+"myday.menu.sort" = "Sort (%@)";
+"myday.menu.import" = "Import Tasks to Today";
+"myday.sort.manual" = "Default";
+"myday.sort.important" = "Important First";
+"myday.sort.estimated" = "Most Pomodoros";
+"myday.empty.zero_title" = "No tasks planned for today";
+"myday.empty.zero_desc" = "Add your first task above, Batong is right here with you";
+"myday.empty.done_title" = "All tasks completed!";
+"myday.empty.done_desc" = "Batong approves a cozy break and a sip of water";
+"myday.import.title" = "Add to My Day";
+"myday.import.empty_title" = "No tasks to import";
+"myday.import.empty_desc" = "All open tasks are already in My Day";
+"myday.import.btn" = "Add";
+"myday.import.meta" = "%@ · Est. %d pomodoros";
+
+/* Task Row & Detail */
+"task.context.focus" = "Start Focus Session";
+"task.context.unstar" = "Remove Importance";
+"task.context.star" = "Mark as Important";
+"task.context.remove_myday" = "Remove from My Day";
+"task.context.add_myday" = "Add to My Day";
+"task.context.delete" = "Delete Task";
+"task.detail.title" = "Task Details";
+"task.detail.name_placeholder" = "Task title";
+"task.detail.notes_placeholder" = "Add notes (Batong will keep track)...";
+"task.detail.pomo_goal" = "Pomodoro Goal";
+"task.detail.pomo_progress" = "Done %d / Est. %d";
+"task.detail.pomo_estimate" = "Estimated %d pomodoros (~%d min)";
+"task.detail.start_now" = "Focus on This Task Now";
+"task.detail.list" = "List";
+"task.detail.myday" = "Add to My Day";
+"task.detail.important" = "Mark as Important";
+"task.detail.due_toggle" = "Set Due Date";
+"task.detail.due_date" = "Due Date";
+"task.detail.delete_confirm" = "Delete this task?";
+
+/* Pomodoro Focus */
+"focus.title" = "Focus";
+"focus.phase.focus" = "Focus";
+"focus.phase.short" = "Short";
+"focus.phase.long" = "Long";
+"focus.current_task" = "Current Task";
+"focus.free_focus_pick" = "Free Focus (Tap to pick a task)";
+"focus.free_focus" = "Free Focus";
+"focus.summary" = "Today: %d pomodoros · %d min";
+"focus.banner.supervising" = "Batong Supervising";
+"focus.banner.working" = "Batong Watching · %@";
+"focus.banner.resting" = "Break with Batong · %@";
+"focus.sub.ready" = "Start when ready — Batong is watching over you";
+"focus.sub.running" = "Shh, stay focused. Batong is keeping watch on the desk";
+"focus.sub.paused" = "Taking a breather? Batong is wagging its tail waiting";
+"focus.sub.short_running" = "Batong is stretching — time to stand up and move";
+"focus.sub.short_ready" = "Short break: grab some water and pet Batong";
+"focus.sub.long_running" = "Great streak! Batong curled up for a long break";
+"focus.sub.long_ready" = "Enjoy a long break and recharge";
+"focus.confirm.reset_msg" = "Batong is watching! Reset the current timer?";
+"focus.confirm.reset_btn" = "Reset Timer";
+"focus.confirm.skip_msg" = "Skip this session and move to the next phase?";
+"focus.confirm.skip_btn" = "Skip Phase";
+"focus.confirm.switch_msg" = "Timer is still active. Switch to \"%@\"?";
+"focus.confirm.switch_btn" = "Switch";
+"focus.confirm.keep" = "Keep Going";
+"focus.picker.title" = "Choose Focus Task";
+"focus.picker.free" = "Free Focus (No linked task)";
+"focus.picker.section" = "Select a To-Do";
+"focus.toast.done" = "1 pomodoro done (%d min) — Batong is proud of you!";
+"focus.toast.break_done" = "Break's over! Batong is back on the desk waiting~";
+"focus.notif.focus_title" = "🍅 Focus Complete!";
+"focus.notif.focus_body" = "You focused for %d min! Batong says it's time for a stretch.";
+"focus.notif.break_title" = "🐾 Break Over";
+"focus.notif.break_body" = "Batong is back on the red plaid blanket waiting for your next round!";
+
+/* Settings */
+"settings.title" = "Timer Settings";
+"settings.sec.duration" = "Durations (Minutes)";
+"settings.focus_min" = "Focus: %d min";
+"settings.short_min" = "Short Break: %d min";
+"settings.long_min" = "Long Break: %d min";
+"settings.sec.goal" = "Daily Goal & Flow";
+"settings.daily_goal" = "Daily Goal: %d pomodoros";
+"settings.long_interval" = "Long Break Every %d Pomodoros";
+"settings.auto_break" = "Auto-start Breaks";
+"settings.auto_focus" = "Auto-start Focus";
+"settings.sec.feedback" = "Alerts & Haptics";
+"settings.sound" = "Completion Chime & Alert Sound";
+"settings.haptics" = "Haptic Feedback";
+"settings.restore_default" = "Restore Standard (25 / 5 / 15)";
+
+/* Lists */
+"lists.header_title" = "Batong's Lists";
+"lists.header_sub" = "%d left today · %d min focused";
+"lists.search" = "Search tasks";
+"lists.search_results" = "Results (%d)";
+"lists.search_empty" = "No tasks matching \"%@\"";
+"lists.smart.myday" = "My Day";
+"lists.smart.important" = "Important";
+"lists.smart.planned" = "Planned";
+"lists.smart.history" = "Focus History";
+"lists.smart.all" = "All Tasks";
+"lists.my_lists" = "My Lists";
+"lists.new_list" = "New List";
+"lists.edit_list" = "Edit List";
+"lists.edit_list_ctx" = "Edit Name & Color";
+"lists.delete_list" = "Delete List";
+"lists.add_to_smart" = "Quick add to \"%@\"...";
+"lists.add_to_custom" = "Add a task to \"%@\"...";
+"lists.empty_title" = "No Tasks";
+"lists.empty_desc" = "Add your first task above";
+"lists.custom_empty_title" = "List is Empty";
+"lists.custom_empty_desc" = "Add the first task to \"%@\"";
+"lists.form.name" = "List Name";
+"lists.form.placeholder" = "e.g., Reading, Fitness, Travel...";
+"lists.form.color" = "Dot Color";
+
+/* History */
+"history.title" = "Focus History";
+"history.add_manual" = "Log";
+"history.manual_badge" = "Manual";
+"history.day_summary" = "%d pomodoros · %d min";
+"history.empty_title" = "No Focus Records Yet";
+"history.empty_desc" = "Finish a pomodoro or tap + to log one manually";
+"history.manual.title" = "Log Pomodoro";
+"history.manual.task_sec" = "Linked Task";
+"history.manual.task" = "Task";
+"history.manual.time_sec" = "Session Time";
+"history.manual.duration" = "Duration: %d min";
+"history.manual.end_time" = "End Time";
+
+/* Batong Profile */
+"batong.title" = "Batong Hub";
+"batong.name" = "Batong";
+"batong.pet" = "Pet 🐾";
+"batong.mood.working" = "Supervising";
+"batong.mood.resting" = "Stretching";
+"batong.mood.waiting" = "Waiting";
+"batong.mood.purring" = "Purring";
+"batong.quote.0" = "Awesome focus today! One more pomodoro earns chin scratches~";
+"batong.quote.1" = "Meow~ Put the phone down, Batong is right here on the plaid blanket!";
+"batong.quote.2" = "Purr... Time flies when you focus. Don't forget short breaks!";
+"batong.quote.3" = "Just start the first 5 minutes — Batong promises it gets easier!";
+"batong.quote.4" = "Great work! Batong counted every single tomato you earned today.";
+"batong.metric.today" = "Today";
+"batong.metric.today_unit" = "min";
+"batong.metric.total" = "Total";
+"batong.metric.total_unit" = "pomo";
+"batong.metric.done" = "Done";
+"batong.metric.done_unit" = "all";
+"batong.week_card.title" = "7-Day Time Spent (Stacked)";
+"batong.week_card.total" = "Total %@";
+"batong.week_card.more" = "Details";
+"batong.dist.title" = "Time by Category";
+"batong.setting.timer" = "Focus Durations & Goal";
+"batong.setting.timer_val" = "%d/%d/%d min";
+"batong.setting.history" = "Pomodoro Timeline";
+"batong.setting.history_val" = "%d logs";
+"batong.setting.notif" = "Background Notifications";
+"batong.setting.notif_on" = "Enabled";
+"batong.setting.notif_off" = "Denied";
+"batong.setting.notif_ask" = "Enable";
+"batong.setting.notif_check" = "Check";
+"batong.setting.reset" = "Restore Demo Data";
+"batong.setting.reset_msg" = "Clear all tasks & records and restore the initial demo dataset?";
+"batong.setting.reset_btn" = "Restore Demo Data";
+
+/* Time Analytics */
+"analytics.title" = "Time Spent";
+"analytics.range.day" = "Day";
+"analytics.range.week" = "Week";
+"analytics.range.month" = "Month";
+"analytics.range.all" = "All";
+"analytics.sub.day" = "Time Spent Today";
+"analytics.sub.week" = "Time Spent (7 Days)";
+"analytics.sub.month" = "Time Spent (30 Days)";
+"analytics.sub.all" = "All-Time Total";
+"analytics.mode.category" = "By List";
+"analytics.mode.task" = "By Task";
+"analytics.filtered" = "Filter: %@";
+"analytics.avg_summary" = "%d pomodoros · Daily avg %@";
+"analytics.detail_title" = "Time Breakdown";
+"analytics.pomo_count" = "(%d)";
+"analytics.task_meta" = "%@ · %d pomodoros · %d%%";
+"analytics.empty" = "No focus records in this period yet. Start a pomodoro!";
+"analytics.slot.night" = "Night";
+"analytics.slot.morning" = "AM";
+"analytics.slot.afternoon" = "PM";
+"analytics.slot.evening" = "Eve";
+"analytics.label.today" = "Today";
+"analytics.label.last6d" = "Last 6d";
+"analytics.label.month" = "M%d";
