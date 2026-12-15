@@ -143,7 +143,7 @@ struct BatongProfileView: View {
         } label: {
             HStack(spacing: 14) {
                 BatongAnimatedAvatar(
-                    state: store.phase.isBreak ? .resting : (store.isRunning ? .welding : .supervising),
+                    state: store.phase == .shortBreak ? .shortBreak : (store.phase == .longBreak ? .longBreak : (store.isRunning ? .welding : .supervising)),
                     size: 68
                 )
 

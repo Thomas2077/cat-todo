@@ -216,10 +216,14 @@ struct PomodoroFocusView: View {
     }
 
     private var catVisualState: BatongVisualState {
-        if store.phase.isBreak {
-            return .resting
+        switch store.phase {
+        case .focus:
+            return store.isRunning ? .welding : .supervising
+        case .shortBreak:
+            return .shortBreak
+        case .longBreak:
+            return .longBreak
         }
-        return store.isRunning ? .welding : .supervising
     }
 
     private func phaseIcon(for phase: PomodoroPhase) -> String {

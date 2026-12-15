@@ -3,7 +3,8 @@ import SwiftUI
 enum BatongVisualState {
     case supervising
     case welding
-    case resting
+    case shortBreak
+    case longBreak
 }
 
 struct BatongAnimatedAvatar: View {
@@ -15,8 +16,10 @@ struct BatongAnimatedAvatar: View {
             switch state {
             case .welding:
                 weldingView
-            case .resting:
-                restingView
+            case .shortBreak:
+                restingView(imageName: "batong_short_break")
+            case .longBreak:
+                restingView(imageName: "batong_resting")
             case .supervising:
                 Image("batong_avatar")
                     .resizable()
@@ -124,13 +127,13 @@ struct BatongAnimatedAvatar: View {
     }
 
     // MARK: - Cozy Resting Nap Animation (Gentle Breathing + Floating Zzz)
-    private var restingView: some View {
+    private func restingView(imageName: String) -> some View {
         TimelineView(.animation(minimumInterval: 1.0 / 24.0)) { context in
             let t = context.date.timeIntervalSinceReferenceDate
             let breath = 1.0 + 0.022 * sin(t * 1.6)
 
             ZStack {
-                Image("batong_resting")
+                Image(imageName)
                     .resizable()
                     .scaledToFill()
                     .frame(width: size, height: size)
