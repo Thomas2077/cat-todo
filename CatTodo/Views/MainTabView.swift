@@ -31,8 +31,26 @@ struct MainTabView: View {
                     .transition(.move(edge: .top).combined(with: .opacity))
                     .zIndex(10)
             }
+
+            if let alarmTitle = store.activeAlarmTitle {
+                CuteAlarmOverlay(
+                    title: alarmTitle,
+                    subtitle: store.activeAlarmSubtitle ?? "",
+                    onReplaySound: {
+                        AlarmSoundPlayer.shared.play(store.alarmSound)
+                    },
+                    onDismiss: {
+                        AlarmSoundPlayer.shared.stop()
+                        store.activeAlarmTitle = nil
+                        store.activeAlarmSubtitle = nil
+                    }
+                )
+                .transition(.opacity.combined(with: .scale(scale: 0.92)))
+                .zIndex(20)
+            }
         }
         .animation(.spring(response: 0.35, dampingFraction: 0.85), value: store.completionBannerMessage)
+        .animation(.spring(response: 0.35, dampingFraction: 0.82), value: store.activeAlarmTitle)
     }
 
     private var customBottomTabBar: some View {
@@ -156,6 +174,94 @@ struct MainTabView: View {
                     store.completionBannerMessage = nil
                 }
             }
+        }
+    }
+}
+
+// MARK: - Cute Animated Batong Alarm Overlay
+private struct CuteAlarmOverlay: View {
+    let title: String
+    let subtitle: String
+    let onReplaySound: () -> Void
+    let onDismiss: () -> Void
+
+    @State private var pulse = false
+
+    var body: some View {
+        ZStack {
+            Color.black.opacity(0.35)
+                .ignoresSafeArea()
+                .onTapGesture { onDismiss() }
+
+            VStack(spacing: 16) {
+                ZStack {
+                    Circle()
+                        .stroke(BatongTheme.blanketRed.opacity(0.28), lineWidth: 6)
+                        .frame(width: 112, height: 112)
+                        .scaleEffect(pulse ? 1.18 : 0.96)
+                        .opacity(pulse ? 0.15 : 0.8)
+
+                    Image("batong_avatar")
+                        .resizable()
+                        .scaledToFill()
+                        .frame(width: 92, height: 92)
+                        .clipShape(Circle())
+                        .overlay(Circle().stroke(Color.white, lineWidth: 3.5))
+                        .rotationEffect(.degrees(pulse ? 5 : -5))
+                        .shadow(color: .black.opacity(0.12), radius: 8, y: 4)
+                }
+                .onAppear {
+                    withAnimation(.easeInOut(duration: 0.75).repeatForever(autoreverses: true)) {
+                        pulse = true
+                    }
+                }
+
+                Text(title)
+                    .font(BatongTheme.font(size: 20, weight: .bold))
+                    .foregroundStyle(BatongTheme.inkPrimary)
+
+                Text(subtitle)
+                    .font(BatongTheme.font(size: 14))
+                    .foregroundStyle(BatongTheme.inkSecondary)
+                    .multilineTextAlignment(.center)
+                    .padding(.horizontal, 8)
+
+                HStack(spacing: 12) {
+                    Button {
+                        onReplaySound()
+                    } label: {
+                        HStack(spacing: 5) {
+                            Image(systemName: "speaker.wave.2.fill")
+                            Text(L10n.tr("alarm.modal.replay"))
+                        }
+                        .font(BatongTheme.font(size: 13.5, weight: .medium))
+                        .foregroundStyle(BatongTheme.eyeBlue)
+                        .padding(.horizontal, 14)
+                        .padding(.vertical, 11)
+                        .background(Capsule().fill(BatongTheme.eyeBlue.opacity(0.12)))
+                    }
+
+                    Button {
+                        onDismiss()
+                    } label: {
+                        Text(L10n.tr("alarm.modal.ok"))
+                            .font(BatongTheme.font(size: 14, weight: .semibold))
+                            .foregroundStyle(.white)
+                            .padding(.horizontal, 20)
+                            .padding(.vertical, 11)
+                            .background(Capsule().fill(BatongTheme.blanketRed))
+                    }
+                }
+                .padding(.top, 4)
+            }
+            .padding(24)
+            .frame(maxWidth: 320)
+            .background(
+                RoundedRectangle(cornerRadius: 24, style: .continuous)
+                    .fill(BatongTheme.cardWhite)
+                    .shadow(color: .black.opacity(0.18), radius: 20, y: 10)
+            )
+            .padding(.horizontal, 24)
         }
     }
 }

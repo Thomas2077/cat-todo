@@ -215,6 +215,21 @@ struct PomodoroFocusView: View {
         .buttonStyle(.plain)
     }
 
+    private var catVisualState: BatongVisualState {
+        if store.phase.isBreak {
+            return .resting
+        }
+        return store.isRunning ? .welding : .supervising
+    }
+
+    private func phaseIcon(for phase: PomodoroPhase) -> String {
+        switch phase {
+        case .focus: return "flame.fill"
+        case .shortBreak: return "bed.double.fill"
+        case .longBreak: return "moon.zzz.fill"
+        }
+    }
+
     private var phaseSegmentPicker: some View {
         HStack(spacing: 4) {
             ForEach(PomodoroPhase.allCases) { phase in
@@ -227,16 +242,21 @@ struct PomodoroFocusView: View {
                         store.selectPhase(phase)
                     }
                 } label: {
-                    Text("\(phase.title) \(store.minutes(for: phase))")
-                        .font(BatongTheme.font(size: 13.5, weight: isSelected ? .semibold : .regular))
-                        .foregroundStyle(isSelected ? BatongTheme.inkPrimary : BatongTheme.inkSecondary)
-                        .frame(maxWidth: .infinity)
-                        .padding(.vertical, 8)
-                        .background(
-                            RoundedRectangle(cornerRadius: 10, style: .continuous)
-                                .fill(isSelected ? BatongTheme.cardWhite : Color.clear)
-                                .shadow(color: isSelected ? .black.opacity(0.05) : .clear, radius: 3, y: 1)
-                        )
+                    HStack(spacing: 4) {
+                        Image(systemName: phaseIcon(for: phase))
+                            .font(.system(size: 11.5, weight: .semibold))
+                            .foregroundStyle(isSelected ? (phase == .focus ? BatongTheme.blanketRed : BatongTheme.sageGreen) : BatongTheme.inkSecondary)
+                        Text("\(phase.title) \(store.minutes(for: phase))")
+                            .font(BatongTheme.font(size: 13, weight: isSelected ? .semibold : .regular))
+                            .foregroundStyle(isSelected ? BatongTheme.inkPrimary : BatongTheme.inkSecondary)
+                    }
+                    .frame(maxWidth: .infinity)
+                    .padding(.vertical, 8)
+                    .background(
+                        RoundedRectangle(cornerRadius: 10, style: .continuous)
+                            .fill(isSelected ? BatongTheme.cardWhite : Color.clear)
+                            .shadow(color: isSelected ? .black.opacity(0.05) : .clear, radius: 3, y: 1)
+                    )
                 }
                 .buttonStyle(.plain)
             }
@@ -264,13 +284,9 @@ struct PomodoroFocusView: View {
                 .frame(width: 220, height: 220)
                 .animation(.linear(duration: 0.35), value: remainingProportion)
 
-            Image("batong_avatar")
-                .resizable()
-                .scaledToFill()
-                .frame(width: 184, height: 184)
-                .clipShape(Circle())
-                .overlay(Circle().stroke(Color.white, lineWidth: 4.5))
-                .shadow(color: .black.opacity(0.06), radius: 6, y: 2)
+            BatongAnimatedAvatar(state: catVisualState, size: 184)
+                .animation(.easeInOut(duration: 0.3), value: store.phase)
+                .animation(.easeInOut(duration: 0.3), value: store.isRunning)
         }
     }
 

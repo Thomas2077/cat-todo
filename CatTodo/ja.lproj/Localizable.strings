@@ -219,3 +219,24 @@
 "analytics.label.today" = "今日";
 "analytics.label.last6d" = "直近6日";
 "analytics.label.month" = "%d月";
+
+/* Cute Alarm */
+"alarm.sound.meow" = "🐾 八筒のキュート鳴きベル";
+"alarm.sound.musicbox" = "🎵 絵本オルゴール";
+"alarm.sound.windchime" = "🎐 ほっこり風鈴";
+"alarm.modal.focus_title" = "チリン！集中完了 🍅";
+"alarm.modal.break_title" = "にゃー、休憩終了だよ 🐾";
+"alarm.modal.ok" = "わかった、八筒をなでる";
+"alarm.modal.replay" = "もう一度聴く";
+
+/* Voice Add Task */
+"voice.title" = "音声でタスク追加";
+"voice.listening" = "八筒が聞いているよ… タップして停止";
+"voice.tap_to_speak" = "マイクをタップして話す";
+"voice.transcript_placeholder" = "話した内容がここに表示されます…";
+"voice.clear" = "クリア";
+"voice.est_pomo" = "予想 %d ポモドーロ";
+"voice.add_today" = "「今日の予定」に追加";
+"voice.error.speech_denied" = "設定で音声認識を許可してください";
+"voice.error.mic_denied" = "設定でマイクへのアクセスを許可してください";
+"voice.error.unavailable" = "音声認識は現在利用できません";

@@ -219,3 +219,24 @@
 "analytics.label.today" = "今日";
 "analytics.label.last6d" = "近6天";
 "analytics.label.month" = "%d月";
+
+/* Cute Alarm */
+"alarm.sound.meow" = "🐾 八筒软萌喵铃";
+"alarm.sound.musicbox" = "🎵 绘本八音盒";
+"alarm.sound.windchime" = "🎐 暖心小风铃";
+"alarm.modal.focus_title" = "叮咚！专注时间到 🍅";
+"alarm.modal.break_title" = "喵～休息结束啦 🐾";
+"alarm.modal.ok" = "知道啦，摸摸八筒";
+"alarm.modal.replay" = "再听一次";
+
+/* Voice Add Task */
+"voice.title" = "语音添加任务";
+"voice.listening" = "八筒正在认真听，说完点停止…";
+"voice.tap_to_speak" = "点击麦克风开始说话";
+"voice.transcript_placeholder" = "说出的内容会实时显示在这里，也可微调…";
+"voice.clear" = "清空";
+"voice.est_pomo" = "预估 %d 个番茄";
+"voice.add_today" = "添加到「我的一天」";
+"voice.error.speech_denied" = "请在系统设置中开启语音识别权限";
+"voice.error.mic_denied" = "请在系统设置中开启麦克风权限";
+"voice.error.unavailable" = "当前语音识别暂不可用，请稍后再试";

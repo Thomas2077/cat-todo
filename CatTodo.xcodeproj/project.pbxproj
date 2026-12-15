@@ -137,6 +137,8 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "八筒 To Do";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "八筒 To Do 需要麦克风权限来语音添加待办任务";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "八筒 To Do 需要语音识别权限将你说的话转为待办事项";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -167,6 +169,8 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "八筒 To Do";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "八筒 To Do 需要麦克风权限来语音添加待办任务";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "八筒 To Do 需要语音识别权限将你说的话转为待办事项";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;

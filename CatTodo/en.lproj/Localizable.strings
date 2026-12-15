@@ -219,3 +219,24 @@
 "analytics.label.today" = "Today";
 "analytics.label.last6d" = "Last 6d";
 "analytics.label.month" = "M%d";
+
+/* Cute Alarm */
+"alarm.sound.meow" = "🐾 Cute Batong Meow";
+"alarm.sound.musicbox" = "🎵 Storybook Music Box";
+"alarm.sound.windchime" = "🎐 Cozy Wind Chime";
+"alarm.modal.focus_title" = "Ding! Focus Complete 🍅";
+"alarm.modal.break_title" = "Meow~ Break's Over 🐾";
+"alarm.modal.ok" = "Got it, Pet Batong";
+"alarm.modal.replay" = "Replay";
+
+/* Voice Add Task */
+"voice.title" = "Voice Add Task";
+"voice.listening" = "Batong is listening… Tap to stop";
+"voice.tap_to_speak" = "Tap microphone to speak";
+"voice.transcript_placeholder" = "Your spoken task appears here…";
+"voice.clear" = "Clear";
+"voice.est_pomo" = "Est. %d pomodoros";
+"voice.add_today" = "Add to My Day";
+"voice.error.speech_denied" = "Please enable Speech Recognition in Settings";
+"voice.error.mic_denied" = "Please enable Microphone access in Settings";
+"voice.error.unavailable" = "Speech recognition is temporarily unavailable";

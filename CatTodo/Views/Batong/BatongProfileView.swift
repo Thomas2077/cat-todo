@@ -142,12 +142,10 @@ struct BatongProfileView: View {
             BatongFeedback.lightTap(enabled: store.hapticsEnabled)
         } label: {
             HStack(spacing: 14) {
-                Image("batong_avatar")
-                    .resizable()
-                    .scaledToFill()
-                    .frame(width: 68, height: 68)
-                    .clipShape(Circle())
-                    .overlay(Circle().stroke(BatongTheme.creamBackground, lineWidth: 2.5))
+                BatongAnimatedAvatar(
+                    state: store.phase.isBreak ? .resting : (store.isRunning ? .welding : .supervising),
+                    size: 68
+                )
 
                 VStack(alignment: .leading, spacing: 6) {
                     HStack(spacing: 8) {

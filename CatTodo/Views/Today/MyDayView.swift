@@ -27,6 +27,7 @@ struct MyDayView: View {
     @State private var showCompleted: Bool = true
     @State private var sortOption: MyDaySortOption = .manual
     @State private var showImportSheet: Bool = false
+    @State private var showVoiceAddSheet: Bool = false
     @FocusState private var isAddFieldFocused: Bool
 
     private var myDayTasksAll: [TodoItem] {
@@ -139,6 +140,9 @@ struct MyDayView: View {
         .sheet(isPresented: $showImportSheet) {
             ImportToMyDaySheet()
         }
+        .sheet(isPresented: $showVoiceAddSheet) {
+            VoiceAddTaskSheet()
+        }
     }
 
     private var bannerHeader: some View {
@@ -202,8 +206,9 @@ struct MyDayView: View {
 
                 HStack {
                     HStack(spacing: 6) {
-                        Image(systemName: "pawprint.fill")
+                        Image(systemName: store.isRunning ? (store.phase == .focus ? "flame.fill" : "moon.zzz.fill") : "pawprint.fill")
                             .font(.system(size: 11))
+                            .foregroundStyle(store.isRunning && store.phase == .focus ? Color(hex: "FFD166") : .white)
                         Text(store.bannerStatusText)
                             .font(BatongTheme.font(size: 12, weight: .semibold))
                     }
@@ -247,6 +252,19 @@ struct MyDayView: View {
                         .padding(.vertical, 6)
                         .background(Capsule().fill(BatongTheme.eyeBlue))
                 }
+            } else {
+                Button {
+                    BatongFeedback.lightTap(enabled: store.hapticsEnabled)
+                    showVoiceAddSheet = true
+                } label: {
+                    Image(systemName: "mic.fill")
+                        .font(.system(size: 14, weight: .semibold))
+                        .foregroundStyle(BatongTheme.eyeBlue)
+                        .frame(width: 32, height: 32)
+                        .background(Circle().fill(BatongTheme.eyeBlue.opacity(0.12)))
+                }
+                .buttonStyle(.plain)
+                .accessibilityLabel(L10n.tr("voice.title"))
             }
         }
         .padding(.horizontal, 14)

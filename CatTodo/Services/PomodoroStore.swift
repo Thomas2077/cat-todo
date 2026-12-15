@@ -89,6 +89,9 @@ final class PomodoroStore {
     var soundEnabled: Bool {
         didSet { UserDefaults.standard.set(soundEnabled, forKey: "batong_soundEnabled") }
     }
+    var alarmSound: AlarmSoundOption {
+        didSet { UserDefaults.standard.set(alarmSound.rawValue, forKey: "batong_alarmSound") }
+    }
 
     // MARK: - Timer State
     var phase: PomodoroPhase = .focus
@@ -96,6 +99,8 @@ final class PomodoroStore {
     var isRunning: Bool = false
     var completedCyclesInStreak: Int = 0
     var completionBannerMessage: String?
+    var activeAlarmTitle: String?
+    var activeAlarmSubtitle: String?
 
     private var targetEndDate: Date?
     private var phaseStartedAt: Date?
@@ -126,6 +131,8 @@ final class PomodoroStore {
         self.autoStartFocus = defaults.bool(forKey: "batong_autoStartFocus")
         self.hapticsEnabled = defaults.object(forKey: "batong_hapticsEnabled") as? Bool ?? true
         self.soundEnabled = defaults.object(forKey: "batong_soundEnabled") as? Bool ?? true
+        let savedSound = defaults.string(forKey: "batong_alarmSound") ?? AlarmSoundOption.meowChime.rawValue
+        self.alarmSound = AlarmSoundOption(rawValue: savedSound) ?? .meowChime
         self.remainingSeconds = max(1, fMin) * 60
     }
 
@@ -319,18 +326,23 @@ final class PomodoroStore {
         stopTicker()
         cancelScheduledNotification()
 
-        BatongFeedback.success(hapticsEnabled: hapticsEnabled, soundEnabled: soundEnabled)
+        BatongFeedback.success(hapticsEnabled: hapticsEnabled, soundEnabled: false)
+        if soundEnabled {
+            AlarmSoundPlayer.shared.play(alarmSound)
+        }
 
         if phase == .focus {
             recordCompletedPomodoro(endTime: finishedDate)
             completedCyclesInStreak += 1
-            completionBannerMessage = L10n.tr("focus.toast.done", focusMinutes)
+            activeAlarmTitle = L10n.tr("alarm.modal.focus_title")
+            activeAlarmSubtitle = L10n.tr("focus.toast.done", focusMinutes)
             advancePhase(completedFocus: true)
             if autoStartBreak {
                 start()
             }
         } else {
-            completionBannerMessage = L10n.tr("focus.toast.break_done")
+            activeAlarmTitle = L10n.tr("alarm.modal.break_title")
+            activeAlarmSubtitle = L10n.tr("focus.toast.break_done")
             advancePhase(completedFocus: false)
             if autoStartFocus {
                 start()
@@ -399,7 +411,7 @@ final class PomodoroStore {
             content.body = L10n.tr("focus.notif.break_body")
         }
         if soundEnabled {
-            content.sound = .default
+            content.sound = alarmSound.notificationSound
         }
 
         let trigger = UNTimeIntervalNotificationTrigger(timeInterval: interval, repeats: false)

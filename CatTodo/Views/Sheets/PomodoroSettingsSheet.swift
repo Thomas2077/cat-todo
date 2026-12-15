@@ -27,6 +27,30 @@ struct PomodoroSettingsSheet: View {
                 Section(L10n.tr("settings.sec.feedback")) {
                     Toggle(L10n.tr("settings.sound"), isOn: $bindableStore.soundEnabled)
                         .tint(BatongTheme.eyeBlue)
+
+                    if store.soundEnabled {
+                        ForEach(AlarmSoundOption.allCases) { option in
+                            Button {
+                                store.alarmSound = option
+                                AlarmSoundPlayer.shared.play(option)
+                                BatongFeedback.lightTap(enabled: store.hapticsEnabled)
+                            } label: {
+                                HStack {
+                                    Image(systemName: store.alarmSound == option ? "checkmark.circle.fill" : "circle")
+                                        .foregroundStyle(store.alarmSound == option ? BatongTheme.blanketRed : BatongTheme.inkMuted)
+                                    Text(option.title)
+                                        .font(BatongTheme.font(size: 14.5))
+                                        .foregroundStyle(BatongTheme.inkPrimary)
+                                    Spacer()
+                                    Image(systemName: "speaker.wave.2.fill")
+                                        .font(.system(size: 13))
+                                        .foregroundStyle(BatongTheme.eyeBlue)
+                                }
+                            }
+                            .buttonStyle(.plain)
+                        }
+                    }
+
                     Toggle(L10n.tr("settings.haptics"), isOn: $bindableStore.hapticsEnabled)
                         .tint(BatongTheme.eyeBlue)
                 }
